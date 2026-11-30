@@ -1,7 +1,8 @@
-# VisãoAtiva
+Documentação do projeto **sistema-apoio-decisao-pequenos-negocios**.
 
-Sistema local de apoio à decisão para pequenos negócios, com demonstração baseada
-em uma padaria fictícia. Reúne produtos, vendas e despesas para apresentar
+A aplicação **VisãoAtiva** é um sistema local de apoio à decisão para pequenos
+negócios, com demonstração baseada em uma padaria fictícia. Reúne produtos,
+vendas e despesas para apresentar
 sugestões explicadas, com evidências numéricas e possíveis ações. A decisão final
 permanece com o usuário.
 

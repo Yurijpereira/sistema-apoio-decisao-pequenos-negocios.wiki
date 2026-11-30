@@ -1,5 +1,3 @@
-# Testes e segurança
-
 ## Tipos de teste
 
 | Tipo                      | O que verifica                                                                                  | Local                                                        |

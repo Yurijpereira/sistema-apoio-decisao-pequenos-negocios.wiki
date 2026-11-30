@@ -1,5 +1,3 @@
-# Motor de sugestões
-
 O destaque do VisãoAtiva é transformar registros em sugestões compreensíveis.
 O motor próprio fica em `server/decision/`: recebe dados preparados pelo serviço,
 calcula indicadores e aplica regras determinísticas. Mesmos dados e mesma data

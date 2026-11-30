@@ -1,5 +1,3 @@
-# Execução local
-
 ## Pré-requisitos
 
 - Git, Docker e Docker Compose V2.

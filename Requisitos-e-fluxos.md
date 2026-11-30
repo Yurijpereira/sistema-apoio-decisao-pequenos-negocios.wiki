@@ -1,5 +1,3 @@
-# Requisitos e fluxos
-
 Ator: responsável pelo pequeno negócio utilizando o ambiente local. Os critérios
 abaixo descrevem comportamentos verificáveis do produto; não representam
 entrevistas ou aceite de usuários reais.

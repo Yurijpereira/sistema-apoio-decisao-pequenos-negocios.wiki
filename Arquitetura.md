@@ -1,5 +1,3 @@
-# Arquitetura
-
 Uma aplicação Nuxt 4 com Vue 3 e TypeScript, organizada em camadas. O navegador
 executa a interface Vue; Nitro/H3 executa as APIs em Node.js. Prisma acessa o
 PostgreSQL local. Não há um segundo projeto de backend ou microserviços.

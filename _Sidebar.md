@@ -1,4 +1,4 @@
-**VisãoAtiva**
+**sistema-apoio-decisao-pequenos-negocios**
 
 - [Início](https://github.com/Yurijpereira/sistema-apoio-decisao-pequenos-negocios/wiki/Home)
 - [Requisitos e fluxos](https://github.com/Yurijpereira/sistema-apoio-decisao-pequenos-negocios/wiki/Requisitos-e-fluxos)
